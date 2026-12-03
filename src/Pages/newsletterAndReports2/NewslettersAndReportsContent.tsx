@@ -50,7 +50,7 @@ export const NewslettersAndReportsContent = () => {
         },
         {
           name: "Q2 2026",
-          link: "https://drive.google.com/file/d/1IqENo6VQ11rAe5nMq4J1FIw_5BF_cKEx/view?usp=sharing",
+          link: "https://drive.google.com/file/d/1VDCbAqFIjnVOa9o-1hGnKrTerRk67DGZ/view?usp=sharing",
         },
         {
           name: "Q3 2026",
